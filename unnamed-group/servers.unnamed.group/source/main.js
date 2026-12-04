@@ -2,6 +2,8 @@ import { GameDig as GameDigLib } from "npm:gamedig@5.3.2";
 
 const GameDig = new GameDigLib();
 
+const SOVEREIGN = "213.254.182.156";
+
 const servers = [
   {
     gameName: "Nuclear Option",
@@ -9,7 +11,7 @@ const servers = [
     gamedig: {
       input: {
         type: "protocol-valve",
-        host: "178.63.67.30",
+        host: SOVEREIGN,
         port: 7012,
       },
     },
@@ -20,7 +22,7 @@ const servers = [
     gamedig: {
       input: {
         type: "protocol-valve",
-        host: "178.63.67.30",
+        host: SOVEREIGN,
         port: 7022,
       },
     },
@@ -31,7 +33,7 @@ const servers = [
     gamedig: {
       input: {
         type: "protocol-valve",
-        host: "178.63.67.30",
+        host: SOVEREIGN,
         port: 7032,
       },
     },
@@ -42,7 +44,7 @@ const servers = [
     gamedig: {
       input: {
         type: "protocol-valve",
-        host: "178.63.67.30",
+        host: SOVEREIGN,
         port: 7042,
       },
     },
@@ -53,33 +55,8 @@ const servers = [
     gamedig: {
       input: {
         type: "protocol-valve",
-        host: "178.63.67.30",
+        host: SOVEREIGN,
         port: 7052,
-      },
-    },
-  },
-  {
-    gameName: "Palworld",
-    serverName: "Palworld",
-    portOverride: 8211,
-    gamedig: {
-      input: {
-        type: "palworld",
-        host: "178.63.67.30",
-        port: 8212,
-        username: "admin",
-        password: "lemonroot",
-      },
-    },
-  },
-  {
-    gameName: "Arma Reforger",
-    serverName: "Unnamed Group Test Server",
-    gamedig: {
-      input: {
-        type: "armareforger",
-        host: "178.63.67.30",
-        port: 17777,
       },
     },
   },
