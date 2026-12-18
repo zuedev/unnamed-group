@@ -59,6 +59,26 @@ const servers = [
         port: 7052,
       },
     },
+  {
+    gameName: "Nuclear Option",
+    serverName: "Cold Front Co-op as BDF",
+    gamedig: {
+      input: {
+        type: "protocol-valve",
+        host: SOVEREIGN,
+        port: 7062,
+      },
+    },
+  {
+    gameName: "Nuclear Option",
+    serverName: "Cold Front Co-op as BDF",
+    gamedig: {
+      input: {
+        type: "protocol-valve",
+        host: SOVEREIGN,
+        port: 7072,
+      },
+    },
   },
 ].sort(
   (a, b) =>
