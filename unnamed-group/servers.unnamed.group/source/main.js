@@ -59,6 +59,7 @@ const servers = [
         port: 7052,
       },
     },
+  },
   {
     gameName: "Nuclear Option",
     serverName: "Cold Front Co-op as BDF",
@@ -69,6 +70,7 @@ const servers = [
         port: 7062,
       },
     },
+  },
   {
     gameName: "Nuclear Option",
     serverName: "Cold Front Co-op as BDF",
