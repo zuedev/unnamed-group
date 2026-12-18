@@ -73,7 +73,7 @@ const servers = [
   },
   {
     gameName: "Nuclear Option",
-    serverName: "Cold Front Co-op as BDF",
+    serverName: "Cold Front Co-op as PALA",
     gamedig: {
       input: {
         type: "protocol-valve",
