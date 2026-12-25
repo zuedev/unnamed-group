@@ -1,0 +1,135 @@
+export const ROLES = [
+  {
+    branch: "Naval",
+    value: "Ship Captain",
+    text: "Ship Captain",
+    link: "/handbook/organization/roles#ship-captain",
+  },
+  {
+    branch: "Naval",
+    value: "Pilot",
+    text: "Pilot",
+    link: "/handbook/organization/roles#pilot",
+  },
+  {
+    branch: "Naval",
+    value: "Helmsman",
+    text: "Helmsman",
+    link: "/handbook/organization/roles#helmsman",
+  },
+  {
+    branch: "Naval",
+    value: "Gunner",
+    text: "Gunner",
+    link: "/handbook/organization/roles#gunner",
+  },
+  {
+    branch: "Marine",
+    value: "Tactical Marine",
+    text: "Tactical Marine",
+    link: "/handbook/organization/roles#tactical-marine",
+  },
+  {
+    branch: "Marine",
+    value: "Heavy Marine",
+    text: "Heavy Marine",
+    link: "/handbook/organization/roles#heavy-marine",
+  },
+  {
+    branch: "Marine",
+    value: "Scout Marine",
+    text: "Scout Marine",
+    link: "/handbook/organization/roles#scout-marine",
+  },
+  {
+    branch: "Marine",
+    value: "Combat Medic",
+    text: "Combat Medic",
+    link: "/handbook/organization/roles#combat-medic",
+  },
+  {
+    branch: "Marine",
+    value: "Combat Engineer",
+    text: "Combat Engineer",
+    link: "/handbook/organization/roles#combat-engineer",
+  },
+  {
+    branch: "Marine",
+    value: "Warden",
+    text: "Warden",
+    link: "/handbook/organization/roles#warden",
+  },
+  {
+    branch: "Auxiliary",
+    value: "Engineer",
+    text: "Engineer",
+    link: "/handbook/organization/roles#engineer",
+  },
+  {
+    branch: "Auxiliary",
+    value: "Hazardous Materials Specialist",
+    text: "Hazardous Materials Specialist",
+    link: "/handbook/organization/roles#hazardous-materials-specialist",
+  },
+  {
+    branch: "Auxiliary",
+    value: "Medical Doctor",
+    text: "Medical Doctor",
+    link: "/handbook/organization/roles#medical-doctor",
+  },
+  {
+    branch: "Auxiliary",
+    value: "Quartermaster",
+    text: "Quartermaster",
+    link: "/handbook/organization/roles#quartermaster",
+  },
+  {
+    branch: "Auxiliary",
+    value: "Cargo Technician",
+    text: "Cargo Technician",
+    link: "/handbook/organization/roles#cargo-technician",
+  },
+  {
+    branch: "Auxiliary",
+    value: "Craftsman",
+    text: "Craftsman",
+    link: "/handbook/organization/roles#craftsman",
+  },
+  {
+    branch: "Auxiliary",
+    value: "Mining Technician",
+    text: "Mining Technician",
+    link: "/handbook/organization/roles#mining-technician",
+  },
+  {
+    branch: "Auxiliary",
+    value: "Salvage Operator",
+    text: "Salvage Operator",
+    link: "/handbook/organization/roles#salvage-operator",
+  },
+  {
+    branch: "Auxiliary",
+    value: "Expeditionary Analyst",
+    text: "Expeditionary Analyst",
+    link: "/handbook/organization/roles#expeditionary-analyst",
+  },
+  {
+    branch: "Auxiliary",
+    value: "Intelligence Agent",
+    text: "Intelligence Agent",
+    link: "/handbook/organization/roles#intelligence-agent",
+  },
+];
+
+export const RANK_NAMES = {
+  Naval: ["Cadet", "Ensign", "Lieutenant", "Captain", "Commodore", "Admiral"],
+  Marine: ["Private", "Corporal", "Sergeant", "Major", "Commander", "General"],
+  Auxiliary: [
+    "Trainee",
+    "Technician",
+    "Specialist",
+    "Supervisor",
+    "Chief",
+    "Marshal",
+  ],
+};
