@@ -1,6 +1,9 @@
 # this is the compose file we deploy to the server
 services:
-  app:
+  new-174bg-net:
     build: https://github.com/zuedev/unnamed-group.git#master:174bg/new.174bg.net
     ports:
       - "3893:3000"
+    environment:
+      - DISCORD_CLIENT_ID=1585952910959972474
+      - DISCORD_CLIENT_SECRET=
